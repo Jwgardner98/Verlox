@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated/runtime data (regenerate with generate_logs.py / parse_auth_log.py)
+sample_auth.log
+verlox.db
+
+# Editor
+.vscode/
